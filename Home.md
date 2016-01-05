@@ -1,1 +1,2 @@
 Welcome to the Akvanta wiki!
+Akvanta is a very simple dungeon-crawler-type game with an ASCII-based map which I decided to write as my first major project using HTML5/CSS/JS. The game works as an offline web app and can be saved to the iOS home screen the same way as a native app can be. The app may not work correctly with various-sized screens, and is not optimized for use in desktop browsers.
