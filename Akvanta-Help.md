@@ -6,6 +6,7 @@ Once the page has been loaded once, the game will run based on the downloaded ve
 * The sword button attacks all enemies in a 3x3 area around the player.
 * The red "plus" button activates a healing spell- but only if the player has enough energy to cast it.
 * The unmarked button in the center of the arrow keys interacts with an item if the player is standing on the same tile as the item. 
+
 # The Tiles
 * The map displays initially as a field of 0's.
 * As the player moves, the tiles they've visited become marked with an 'x' and tiles immediately around them are uncovered.
